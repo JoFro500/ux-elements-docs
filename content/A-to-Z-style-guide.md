@@ -442,6 +442,14 @@ The Open Access Support Centre was set up to help people understand their option
 ### OA
 Abbreviation for open access.
 
+### ORCID
+The Open Researcher and Contributor Identifier (ORCID) is widely recognised in the academic community. Always refer to it as ORCID (all capitals) rather than writing the name out in full.
+
+- Use **your ORCID iD** (note the second lowercase “i”) to refer to someone’s individual identifier.
+- Use **your ORCID record** to refer to the information about someone’s publications and career. 
+- Use **your ORCID account** to refer to the record and identifier (**Link your ORCID and Springer Nature accounts**).
+- Use **link** rather than **connect** to describe the authorisation process. Once it’s done, say **you’ve linked your ORCID**. 
+
 ## P
 ### PDF
 All capitals. Not ‘.PDF’
